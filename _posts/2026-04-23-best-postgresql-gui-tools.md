@@ -388,7 +388,7 @@ What makes it different is context awareness. The AI can reference your database
 
 #### Pricing
  
-Free version available. Paid plans start at **$18/month** ($108/year per user).
+Free version available. Paid plans start at: Indie $9, Professional $28, Business $35, **billed annually**.
  
 [**Learn more**](https://www.beekeeperstudio.io/)
 
